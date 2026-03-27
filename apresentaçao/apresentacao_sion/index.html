@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório de Estágio - Sion Energia</title>
+    <!-- Reveal.js CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+    <!-- Google Fonts: Montserrat (Semibold & Medium) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            
+            <!-- SLIDE 1: Title -->
+            <section class="slide-title">
+                <div class="logo-wrapper">
+                    <img src="assets/imagens/logo-branca.png" alt="Sion Logo" class="sion-logo">
+                </div>
+                <div class="title-container">
+                    <h2 class="subtitle1">Relatório de</h2>
+                    <h1 class="main-title">Estágio</h1>
+                    <hr class="separator">
+                    <p class="author"><strong>Yan Luiz</strong> <span class="dot">&middot;</span> Automação & Integrações</p>
+                    <p class="date">Março 2026 <span class="dash">&mdash;</span> Quase 1 mês de experiência</p>
+                </div>
+                <div class="slide-footer">Cooperativa Sion <span class="dot">&middot;</span> Marketing</div>
+            </section>
+
+            <!-- SLIDE 2: Visão Geral -->
+            <section class="slide-timeline">
+                <div class="slide-header">VISÃO GERAL</div>
+                <h2 class="section-title">O que foi feito</h2>
+                
+                <div class="timeline-container">
+                    <!-- Activities mapped across a horizontal flex/grid row with line behind -->
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-nodes">
+                        <!-- Node 1 -->
+                        <div class="timeline-node t1">
+                            <div class="card card-blue">
+                                <p class="card-meta">Semanas 1 &ndash; 2</p>
+                                <h3 class="card-title">Atividade 1</h3>
+                                <p class="card-desc">Clicksign + RD Station</p>
+                            </div>
+                            <div class="circle circle-blue"></div>
+                            <p class="node-date">02/03</p>
+                        </div>
+                        
+                        <!-- Node 2 -->
+                        <div class="timeline-node t2">
+                            <div class="card card-purple">
+                                <p class="card-meta">Semana 3</p>
+                                <h3 class="card-title">Atividade 2</h3>
+                                <p class="card-desc">Landing pages &middot; semana do consumidor</p>
+                            </div>
+                            <div class="circle circle-purple"></div>
+                            <p class="node-date">16/03</p>
+                        </div>
+                        
+                        <!-- Node 3 -->
+                        <div class="timeline-node t3">
+                            <div class="card card-green">
+                                <p class="card-meta">Semana 4 &middot; em andamento</p>
+                                <h3 class="card-title">Atividade 3</h3>
+                                <p class="card-desc">Agente IA &middot; WhatsApp</p>
+                            </div>
+                            <div class="circle circle-green"></div>
+                            <p class="node-date">20/03 &rarr;</p>
+                            <div class="badge-done">90% concluída</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 3: Atividade 01 Problema/Solução -->
+            <section class="slide-activity1">
+                <div class="slide-header">ATIVIDADE 01 <span class="dot">&middot;</span> 02/03 &mdash; 13/03</div>
+                <h2 class="section-title">Integração Clicksign + RD Station CRM</h2>
+                
+                <div class="compare-columns">
+                    <div class="col col-before">
+                        <div class="col-head head-red">
+                            <span class="icon">&#10005;</span> ANTES &mdash; O Problema
+                        </div>
+                        <ul class="col-list">
+                            <li>Cliente assina contrato só com vendedor</li>
+                            <li>Processo levava semanas</li>
+                            <li>Dados do lead não eram salvos no CRM (automatico)</li>
+                            <li>Proposta criada manualmente</li>
+                        </ul>
+                    </div>
+                    <div class="col col-after">
+                        <div class="col-head head-green">
+                            <span class="icon">&#10004;</span> DEPOIS &mdash; A Solução
+                        </div>
+                        <ul class="col-list">
+                            <li>Widget Clicksign embarcado no site</li>
+                            <li>Assinatura digital em minutos</li>
+                            <li>Lead salvo automaticamente no CRM</li>
+                            <li>Fatura armazenada no Google Drive</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="stack-box">
+                    <span class="stack-label">Stack utilizada:</span>
+                    <div class="tags">
+                        <span class="tag tag-blue">Node.js + Express</span>
+                        <span class="tag tag-blue">Clicksign API</span>
+                        <span class="tag tag-blue">RD Station CRM v1</span>
+                        <span class="tag tag-blue">Google Drive API</span>
+                        <span class="tag tag-blue">Vercel + Render</span>
+                        <span class="tag tag-blue">Antigrafity + Claude</span>
+                        <span class="tag tag-blue">GitHub</span>
+                    </div>
+                </div>
+                
+                <div class="impact-box">
+                    <div class="impact-accent"></div>
+                    <div class="impact-content">
+                        <p class="impact-title">Impacto direto:</p>
+                        <p>Digitalização completa do fluxo de adesão &mdash; do primeiro contato até a assinatura do contrato &mdash; eliminando toda intervenção manual nas etapas intermediárias.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 4: Arquitetura Técnica Flowchart (HTML/CSS NATIVO) -->
+            <section class="slide-flowchart">
+                <div class="slide-header">ATIVIDADE 01 <span class="dot">&middot;</span> ARQUITETURA TÉCNICA</div>
+                <h2 class="section-title">Fluxo da Automação</h2>
+                
+                <div class="flowchart-grid">
+                    <!-- Column 1 -->
+                    <div class="fc-col">
+                        <div class="fc-node bg-darkblue border-blue">
+                            <h4>ABA 1<br>Lead</h4>
+                            <p>Nome &middot; Email &middot; WhatsApp<br>Fatura (PDF/IMG)</p>
+                        </div>
+                        <div class="fc-v-arrow">&#11015;</div>
+                        <div class="fc-node bg-darkbrown border-brown">
+                            <h4>Google<br>Drive</h4>
+                            <p>Upload fatura PDF<br>Link salvo no CRM</p>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="fc-col">
+                        <div class="fc-node bg-darkgreen border-green">
+                            <h4>ABA 2<br>Dados</h4>
+                            <p>CPF/CNPJ &middot; CEP<br>Endereço auto (ViaCEP)</p>
+                        </div>
+                        <div class="fc-v-arrow fc-invisible">&#11015;</div> <!-- Spacer -->
+                        <div class="fc-node bg-darkblue border-blue">
+                            <h4>Clicksign<br>API</h4>
+                            <p>Gera doc via template<br>6 templates (planos &times; PF/PJ)</p>
+                        </div>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div class="fc-col">
+                        <div class="fc-node bg-darkpurple border-purple">
+                            <h4>API<br>Backend</h4>
+                            <p>Node.js + Express<br>Render hosting</p>
+                        </div>
+                        <div class="fc-v-arrow">&#11015;</div>
+                        <div class="fc-node bg-darkgreen border-green">
+                            <h4>Widget<br>Embarcado</h4>
+                            <p>Assinatura no próprio site<br>Token por e-mail</p>
+                        </div>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div class="fc-col">
+                        <div class="fc-node bg-darkorange border-orange">
+                            <h4>RD<br>Station</h4>
+                            <p>Contato + Deal<br>Campos preenchidos</p>
+                        </div>
+                        <div class="fc-v-arrow fc-invisible">&#11015;</div> <!-- Spacer -->
+                        <div class="fc-node bg-darkpurple border-purple">
+                            <h4>Webhook<br>Clicksign</h4>
+                            <p>Move card no CRM<br>Com status assinado</p>
+                        </div>
+                    </div>
+
+                    <!-- Horizontal Arrows (Overlay or Positioned Absolute) -->
+                    <div class="fc-h-arrows">
+                         <div class="h-arr arr-1-2">&#10132;</div>
+                         <div class="h-arr arr-2-3">&#10132;</div>
+                         <div class="h-arr arr-3-4">&#10132;</div>
+                         
+                         <div class="h-arr-bottom arr-b-2-3">&#8651;</div>
+                         <div class="h-arr-bottom arr-b-3-4">&#10132;</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 5: Semana do Consumidor Cards -->
+            <section class="slide-activity2">
+                <div class="slide-header">ATIVIDADE 02 <span class="dot">&middot;</span> SEMANA DO CONSUMIDOR</div>
+                <h2 class="section-title">Landing Pages & Formulários de Eventos</h2>
+                <p class="section-subtitle">3 entregas em 1 semana</p>
+                
+                <div class="cards-grid">
+                    <div class="deliver-card">
+                        <div class="del-head bg-yellow">
+                            <h3>ACED Dourados</h3>
+                            <p>17 de março</p>
+                        </div>
+                        <ul class="del-body">
+                            <li>Formulário simples (sem assinatura)</li>
+                            <li>Plano: apenas Ouro</li>
+                            <li>Funil: Externos no RD CRM</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="deliver-card">
+                        <div class="del-head bg-purple">
+                            <h3>AERP</h3>
+                            <p>18&ndash;19 de março</p>
+                        </div>
+                        <ul class="del-body">
+                            <li>Formulário simples (sem assinatura)</li>
+                            <li>Plano: apenas Ouro</li>
+                            <li>Funil: Externos no RD CRM</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="deliver-card">
+                        <div class="del-head bg-green">
+                            <h3>Semana do Consumidor</h3>
+                            <p>Landing Page</p>
+                        </div>
+                        <ul class="del-body">
+                            <li>Landing page com redesign visual</li>
+                            <li>Estilo comercial atrativo</li>
+                            <li>Todos os planos disponíveis</li>
+                            <li>Integração completa com CRM</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="footer-note">Mesma lógica da Atividade 1 reutilizada &mdash; adaptação para múltiplos contextos de evento e responsáveis distintos</p>
+            </section>
+
+            <!-- SLIDE 6: Landing Pages - semana do consumidor -->
+            <section class="slide-screens">
+                <div class="slide-header">ATIVIDADE 02 <span class="dot">&middot;</span> SEMANA DO CONSUMIDOR</div>
+                <h2 class="section-title text-center">Landing Pages - semana do consumidor</h2>
+                
+                <div class="screens-full">
+                    <img src="assets/imagens/image (7).png" alt="Landing Page Full" class="img-top">
+                    <div class="img-row">
+                        <img src="assets/imagens/image (2).png" alt="Screen 1" class="img-sub">
+                        <img src="assets/imagens/image (3).png" alt="Screen 2" class="img-sub">
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 7: forms aerp e aced -->
+            <section class="slide-forms">
+                <div class="slide-header">ATIVIDADE 02 <span class="dot">&middot;</span> SEMANA DO CONSUMIDOR</div>
+                <h2 class="section-title text-center">forms aerp e aced</h2>
+                <div class="forms-full">
+                    <img src="assets/imagens/image (4).png" alt="Form AERP" class="img-form">
+                    <img src="assets/imagens/image (5).png" alt="Form ACED" class="img-form">
+                </div>
+            </section>
+
+            <!-- SLIDE 8: Atividade 03 IA -->
+            <section class="slide-ia">
+                <div class="slide-header">ATIVIDADE 03 <span class="dot">&middot;</span> <span class="text-green">90% CONCLUÍDA</span> <span class="dot">&middot;</span> <span class="text-green">EM ANDAMENTO</span></div>
+                <h2 class="section-title">Agente de IA no WhatsApp</h2>
+                
+                <div class="progress-bar-container">
+                    <div class="progress-bar" style="width: 90%;">Progresso: 90%</div>
+                    <div class="progress-rem">90%</div>
+                </div>
+                
+                <div class="grid-layout">
+                    <div class="box box-what">
+                        <h3 class="box-title title-green">O que o agente faz</h3>
+                        <ul class="clean-list list-white-dot">
+                            <li>Detecta leads que preencheram só a Aba 1 sem assinar</li>
+                            <li>Dispara mensagem proativa no WhatsApp do lead</li>
+                            <li>Responde dúvidas sobre planos, preços e empresa</li>
+                            <li>Convida o lead a retornar e finalizar a adesão</li>
+                        </ul>
+                    </div>
+                    <div class="box-stack cols">
+                        <div class="box box-tools">
+                            <h3 class="box-title title-tools">&#9881; Ferramentas</h3>
+                            <ul class="clean-list list-white-dot">
+                                <li>N8N &mdash; orquestração do fluxo</li>
+                                <li>IA (modelo Groq ) &mdash; respostas</li>
+                                <li>Meta WhatsApp Business</li>
+                                <li>Docker</li>
+                            </ul>
+                        </div>
+                        <div class="box box-pending border-purple">
+                            <h3 class="box-title title-purple">&#8987; Pendente para finalizar</h3>
+                            <ul class="clean-list list-white-dot">
+                                <li>Subir a automação do N8N em produção para rodar 24/7</li>
+                                <li>Site ainda sem domínio definitivo no ar</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 9: Workflow NO N8N -->
+            <section class="slide-n8n">
+                <div class="slide-header">WORKFLOW NO N8N</div>
+                <div class="n8n-scroll">
+                    <div class="n8n-img-html">
+                        <img src="assets/imagens/image (6).png" alt="N8N Workflow">
+                    </div>
+                    <div class="n8n-img-html">
+                        <img src="assets/imagens/prompt.png" alt="Prompt AI Detail">
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 10: Roadmap -->
+            <section class="slide-roadmap">
+                <div class="slide-header">ROADMAP</div>
+                <h2 class="section-title">Próximos Passos & Melhorias</h2>
+                
+                <div class="roadmap-list">
+                    <div class="road-item">Deploy da automação N8N em produção, necessário para o agente operar continuamente juntamente com o site</div>
+                    <div class="road-item">Persistência de Sessão (Recuperação de Carrinho)</div>
+                    <div class="road-item">Análise de Economia em Tempo Real</div>
+                    <div class="road-item">Recuperação Ativa de Contratos via Agente de IA</div>
+                    <div class="road-item">Área do cooperado com login, histórico de faturas e status de contrato</div>
+                </div>
+            </section>
+
+            <!-- SLIDE 11: Reflexão Crítica -->
+            <section class="slide-reflection">
+                <div class="slide-header" style="color:#FFA500">REFLEXÃO CRÍTICA</div>
+                <h2 class="section-title">Aprendizados & Desafios</h2>
+                
+                <div class="reflec-grid">
+                    <div class="reflec-card border-left-blue">
+                        <h3 class="card-tblue">&#129416; Aprendizados Técnicos</h3>
+                        <p>Integração completa de APIs e desenvolvimento de arquitetura Full Stack, unindo Node.js e orquestração via n8n pela primeira vez para criar soluções de ponta a ponta.</p>
+                    </div>
+                    
+                    <div class="reflec-card border-left-green">
+                        <h3 class="card-tgreen">&#9889; Velocidade de Entrega</h3>
+                        <p>Foco absoluto no que precisa ser feito: entregar um produto sólido e funcional, realizando todos os testes necessários para garantir que a solução opere sem falhas</p>
+                    </div>
+                    
+                    <div class="reflec-card border-left-yellow">
+                        <h3 class="card-tyellow">&#128295; Desafios Encontrados</h3>
+                        <p>A maior curva de aprendizado foi a implementação do Widget Embedded da Clicksign. Desafio superado com persistência técnica e suporte da própria Clicksign</p>
+                    </div>
+                    
+                    <div class="reflec-card border-left-purple">
+                        <h3 class="card-tpurple">&#128640; Visão de Produto</h3>
+                        <p>Foco na experiência do cliente e na flexibilidade de interação. Arquitetura pensada para ser escalável, garantindo que a tecnologia suporte o crescimento futuro da cooperativa</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SLIDE 12: Obrigado -->
+            <section class="slide-thanks">
+                <div class="thanks-content">
+                    <h1 class="huge-title">Obrigado!</h1>
+                    <hr class="separator-blue">
+                    
+                    <h2 class="name-blue">Yan Luiz</h2>
+                    <p class="final-desc">Estágio em Automação & Integrações <span class="dot">&middot;</span> Cooperativa Sion</p>
+                    <p class="final-desc">Março 2026</p>
+                    
+                    <div class="stats-row">
+                        <div class="stat"><span class="number">3</span><br><span class="label">Atividades</span></div>
+                        <div class="stat"><span class="number">10+</span><br><span class="label">Ferramentas</span></div>
+                        <div class="stat"><span class="number">100%</span><br><span class="label">Entregues a tempo</span></div>
+                        <div class="stat"><span class="number">&infin;</span><br><span class="label">Aprendizados</span></div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
